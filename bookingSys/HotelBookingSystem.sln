@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12201.205 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingSystem", "HotelBookingSystem\HotelBookingSystem.csproj", "{F23A2DE2-A70B-42DB-AF58-16D43C318293}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelBookingSystem.Tests", "HotelBookingSystem.Tests\HotelBookingSystem.Tests.csproj", "{44E1FF9D-6B3A-476C-AA3D-C4CB2767F672}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F23A2DE2-A70B-42DB-AF58-16D43C318293}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F23A2DE2-A70B-42DB-AF58-16D43C318293}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F23A2DE2-A70B-42DB-AF58-16D43C318293}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F23A2DE2-A70B-42DB-AF58-16D43C318293}.Release|Any CPU.Build.0 = Release|Any CPU
+		{44E1FF9D-6B3A-476C-AA3D-C4CB2767F672}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44E1FF9D-6B3A-476C-AA3D-C4CB2767F672}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44E1FF9D-6B3A-476C-AA3D-C4CB2767F672}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44E1FF9D-6B3A-476C-AA3D-C4CB2767F672}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
